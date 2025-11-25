@@ -1,0 +1,62 @@
+body {
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 40px;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.upload-container {
+  width: 400px;
+  height: 200px;
+  border: 3px dashed #777;
+  border-radius: 10px;
+  background: white;
+  margin: 0 auto;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.upload-container:hover {
+  border-color: #4a90e2;
+}
+
+.upload-container p {
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.upload-container button {
+  margin-top: 10px;
+  padding: 10px 25px;
+  border: none;
+  background: #4a90e2;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.upload-container button:hover {
+  background: #3b7ac0;
+}
+
+.preview {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.preview img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border: 3px solid #ddd;
+  border-radius: 10px;
+}
